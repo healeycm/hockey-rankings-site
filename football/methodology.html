@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology — college football rankings</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mast">
+    <a class="name" href="index.html">College Football Rankings</a>
+    <nav>
+      <a href="index.html">Rankings</a>
+      <a href="methodology.html" class="current">Methodology</a>
+      <a href="../index.html">Hockey</a>
+    </nav>
+  </div>
+  <div class="dateline">Through week 12 &nbsp;&middot;&nbsp; November 21, 2026 &nbsp;&middot;&nbsp; 1540 games</div>
+</header>
+<main class="split">
+
+<div class="col">
+<h1>Methodology</h1>
+<p class="dek">What the numbers mean, and the evidence behind each choice.</p>
+<h2>Two questions</h2>
+<p><strong>Strength of record</strong> asks how good a team's results this season have been, counting every game equally
+whenever it was played. <strong>Current strength</strong> asks how strong the team is now: recent games count more and
+earlier seasons inform the start of the year. Both are shown; they answer different questions and are not meant to agree.</p>
+<h2>The ratings</h2>
+<h3>Massey (strength of record)</h3>
+<p>Least squares on point margins: each game says that one team's rating minus the other's, plus a home-field bonus of
+2.69 points, should equal the margin. Margins are capped at 35 points, because
+football margins stay informative well into blowouts (a cap of 28 or lower was significantly worse in testing, and no cap did
+no better). Ratings are shrunk toward the average to steady teams with few games. Uses this season only. Every FCS team is rated individually, with a fitted average for the FCS tier and another for lower divisions.</p>
+<h3>Bradley-Terry (strength of record)</h3>
+<p>The same idea using only who won, not by how much. It is the baseline: using the margin predicted later games significantly
+better than wins and losses alone. Every FCS team is rated individually, with a fitted average for the FCS tier and another for lower divisions.</p>
+<h3>ELO (current strength)</h3>
+<p>Ratings update game by game; a win over a strong team and a bigger margin move a rating more. In the off-season each rating
+keeps 50% of its distance from the average. Only games between FBS teams are used.</p>
+<h3>Dynamic (current strength)</h3>
+<p>Each team's strength is allowed to drift week by week, fit jointly over the last 2 seasons and this one, so
+last year's closing strength carries into this year and fades as new games arrive. Games against non-FBS teams are used, with all of those teams treated as one opponent.</p>
+<h2>FCS and lower-division games</h2>
+<p>How games against non-FBS teams should count was tested separately for each kind of rating, on more than a decade of
+walk-forward predictions (2015-2025). For the strength-of-record ratings, rating every FCS team with its own average predicted
+FBS-vs-FBS games best. For Dynamic, pooling all non-FBS teams into one was as good as anything else. For ELO, leaving FCS games
+out was not significantly worse than any alternative. Where FCS games are used, an FBS team that loses to an FCS team ranks
+a few percentile points lower than it would otherwise.</p>
+<h2>When the numbers can be trusted</h2>
+<p>Strength-of-record ratings are shown after week 5 and labeled provisional through week
+8. By week 5 the order is close to the final order (rank correlation 0.88); by week 8 the top 25
+shares about 20 of 25 teams with the end-of-season list. Current-strength ratings are shown from the first week.</p>
+<h2>What is not modelled</h2>
+<p>Injuries, rest, weather, coaching changes and the transfer portal. Postseason games are not used to rate teams.
+The ratings are regular-season results only.</p>
+<h2>Data</h2>
+<p>Data provided by CollegeFootballData.com. Game results are used to compute the ratings and to show each team's own results; the underlying data is
+not republished.</p>
+</div>
+<aside><section><h3>Contents</h3><p><a href="index.html">Rankings</a></p></section></aside>
+
+</main>
+<footer class="site-footer">
+  <p>Data provided by CollegeFootballData.com. Not affiliated with the NCAA or any conference.</p>
+</footer>
+</body>
+</html>
