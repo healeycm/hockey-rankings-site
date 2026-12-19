@@ -539,5 +539,21 @@
     "HockeyBT": "Ohio State",
     "ELO": "Wisconsin",
     "Dynamic": "Ohio State"
+  },
+  "men:2026-12-19": {
+    "NPI": "Dartmouth",
+    "KRACH": "Providence",
+    "Massey": "Dartmouth",
+    "HockeyBT": "Providence",
+    "ELO": "Providence",
+    "Dynamic": "Michigan"
+  },
+  "women:2026-12-19": {
+    "NPI": "Ohio State",
+    "KRACH": "Ohio State",
+    "Massey": "Wisconsin",
+    "HockeyBT": "Ohio State",
+    "ELO": "Wisconsin",
+    "Dynamic": "Ohio State"
   }
 }
