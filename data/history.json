@@ -667,5 +667,21 @@
     "HockeyBT": "Ohio State",
     "ELO": "Wisconsin",
     "Dynamic": "Ohio State"
+  },
+  "men:2027-01-02": {
+    "NPI": "Dartmouth",
+    "KRACH": "Providence",
+    "Massey": "Providence",
+    "HockeyBT": "Providence",
+    "ELO": "Providence",
+    "Dynamic": "Michigan"
+  },
+  "women:2027-01-02": {
+    "NPI": "Ohio State",
+    "KRACH": "Ohio State",
+    "Massey": "Wisconsin",
+    "HockeyBT": "Ohio State",
+    "ELO": "Wisconsin",
+    "Dynamic": "Ohio State"
   }
 }
